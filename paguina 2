@@ -1,0 +1,97 @@
+<center><B><V><H1>PRACTICA</H1></V></B></center>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Marquesina CSS</title>
+  <link rel="stylesheet" href="marquesina.css" />
+</head>
+<body>
+  <div class="marquesina">
+    <span>Justin Edgardo Ramirez Machuca</span>
+  </div>
+</body>
+</html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 50px;
+            background-color: rgba(9, 255, 0, 0.596); /* Color inicial */
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #0066ff;
+            color: rgb(255, 0, 85);
+            border: none;
+            border-radius: 5px;  
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0018a1;
+        }
+    </style>
+</head>
+<body>
+
+    <script>
+        function cambiarColor() {
+            // Lista de colores posibles
+            const colores = ["lightblue", "lightgreen", "lightpink", "lightyellow", "lavender"];
+            
+            // Elegir un color aleatorio
+            const colorAleatorio = colores[Math.floor(Math.random() * colores.length)];
+            
+            // Cambiar el color de fondo
+            document.body.style.backgroundColor = colorAleatorio;
+            
+        }
+    </script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejemplo de Bordes</title>
+  <link rel="stylesheet" href="borde.css"> <!-- Tu archivo CSS -->
+</head>
+<body>
+  <div class="caja">
+    Este div tiene un borde de 2px. Nombre de estudiante:
+  </div>
+</body>
+</html>
+
+<DOCTYPE html>
+    <html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body
+
+
+<div style="background-color: rgb(76, 0, 255); padding: 10px;">
+    <h2>Sección Principal</h2>
+    <p>Contenido aquí</p>
+</div>
+<div style="background-color: rgb(60, 255, 0); padding: 10px;">
+<section>
+    <h3>Otra sección</h3>
+    <p>Texto adicional</p>
+</section>
+</div>
+
+
+<bodY>
+</html>
